@@ -224,8 +224,8 @@ status code: 201 created
 
 ===========================================================
 
-  **Lectura**
-**Respuesta:**
+  Lectura
+Respuesta:
 
 [
     {
@@ -258,13 +258,13 @@ status code: 201 created
 
  ============================================================
        
-   **Baja**
+   Baja
 
     localhost:8080/api/products/102
     status code:  204  no content          
 =============================================================
 
-   **Lectura de productos despues de Baja**
+   Lectura de productos despues de Baja
 [
     {
         "productId": 52,
@@ -286,7 +286,7 @@ status code: 201 created
 
 ==============================================================
 
-  **Modificacion**
+  Modificacion
 
 localhost:8080/api/products/1
 modifico producto con id 1, de ser leche entera pasa a deslactosada y de valer 5000
@@ -301,7 +301,7 @@ vale ahora 5.500
 }
 ```
 ==============================================================
-    **Ventas**
+    Ventas 
 
 **Método   **Endpoint**                                                                             **Descripción**
   GET       /api/sales                                                                                Obtener todas las ventas activas
