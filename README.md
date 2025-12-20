@@ -1,5 +1,5 @@
 
-# Sobre el Proyecto
+**Sobre el Proyecto**
 
 Sistema backend RESTful desarrollado en Java y Spring Boot. El sistema simula la gestión completa de operaciones de una cadena de supermercados, incluyendo control de inventario, procesamiento de ventas con descuentos automáticos, gestión multi-sucursal y análisis de datos comerciales.
 
