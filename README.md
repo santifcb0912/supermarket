@@ -152,7 +152,7 @@ El proyecto implementa una Arquitectura en Capas (Layered Architecture) que gara
 └──────────────────────────────────────────────────────────────┘
 
 ┌──────────────────────────────────────────────────────────────┐
-│                🔄 CAPA DE MAPEO (Mapper)                     │
+│                  CAPA DE MAPEO (Mapper)                     │
 │                                                              │
 │  Mapper.java (métodos estáticos)                             │
 │  • toDTO(Sale) → SaleDTO                                     │
