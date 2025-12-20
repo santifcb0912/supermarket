@@ -199,7 +199,9 @@ El proyecto implementa una Arquitectura en Capas (Layered Architecture) que gara
 
   ## DEMOSTRACIÓN ABML PRODUCTOS CON JSON
 
-### 🟢 Alta (Solicitud)
+ Alta
+ 
+ Solicitud
 
 ```json
 {
