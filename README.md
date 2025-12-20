@@ -339,7 +339,7 @@ vale ahora 5.500
   ]
 }
 
-**Respuesta:**
+Respuesta:
 
 {
     "saleId": 353,
@@ -435,6 +435,7 @@ localhost:8080/api/sales/by-branch/103/date-range?startDate=2025-12-05&endDate=2
 ```  
 
 **TOP 1 PRODUCTOS MAS VENDIDOS POR SUCURSAL**
+
 localhost:8080/api/sales/top-Selling/103?limit=1
 ```json
 [
