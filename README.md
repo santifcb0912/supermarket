@@ -301,16 +301,21 @@ vale ahora 5.500
 }
 ```
 ==============================================================
-    Ventas 
+   
+ ## Endpoints de la API
 
-**Método   **Endpoint**                                                                             **Descripción**
-  GET       /api/sales                                                                                Obtener todas las ventas activas
-  POST      /api/sales                                                                                Crear nueva venta
-  PUT       /api/sales/{id}                                                                           Actualizar venta
-  DELETE    /api/sales/{id}?superUser=true                                                            Eliminar venta (requiere permisos)
-  GET       /api/sales/by-branch/{branchId}                                                           Ventas de una sucursal
-  GET       /api/sales/by-branch/{branchId}/date-range?startDate=2025-12-05& endDate=2025-12-19       Ventas por sucursal y rango de fechas
-  GET       /api/sales/top-Selling/{branchId}?limit=1                                                 Productos más vendidos
+**Ventas**
+
+| Método  | Endpoint                                                                                                   | Descripción                             |
+|---------|------------------------------------------------------------------------------------------------------------|-----------------------------------------|
+| GET     | /api/sales                                                                                                 | Obtener todas las ventas activas        |
+| POST    | /api/sales                                                                                                 | Crear nueva venta                       |
+| PUT     | /api/sales/{id}                                                                                            | Actualizar venta                        |
+| DELETE  | /api/sales/{id}?superUser=true                                                                             | Eliminar venta (requiere permisos)      |
+| GET     | /api/sales/by-branch/{branchId}                                                                            | Ventas de una sucursal                  |
+| GET     | /api/sales/by-branch/{branchId}/date-range?startDate=2025-12-05&endDate=2025-12-19                         | Ventas por sucursal y rango de fechas   |
+| GET     | /api/sales/top-Selling/{branchId}?limit=1                                                                  | Productos más vendidos                  |
+
 
 **DEMOSTRACION ALTA DE UNA VENTA CON:**
 - Descuento ya incorporado del 15% x la compra de 5 productos o mas
