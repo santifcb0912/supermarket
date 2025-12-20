@@ -185,16 +185,16 @@ El proyecto implementa una Arquitectura en Capas (Layered Architecture) que gara
 - **Seguridad**  
   Los DTOs evitan exponer la estructura interna de las entidades  
 
+## Endpoints de la API
 
-  # Endpoints de la API
+**Productos**
 
-    **Productos**
-  
-Método    Endpoint           Descripción
-GET      /api/products       Obtener todos los productos
-POST     /api/products       Crear nuevo producto
-PUT      /api/products/{id}  Actualizar producto
-DELETE   /api/products/{id}  Eliminar producto
+| Método  | Endpoint              | Descripción                  |
+|---------|-----------------------|------------------------------|
+| GET     | /api/products         | Obtener todos los productos |
+| POST    | /api/products         | Crear nuevo producto         |
+| PUT     | /api/products/{id}    | Actualizar producto          |
+| DELETE  | /api/products/{id}    | Eliminar producto            |
 
 
    **DEMOSTRACION ABML PRODUCTOS CON JSON**
