@@ -72,7 +72,7 @@ GitHub                     - Repositorio remoto
 #Arquitectura del Sistema
 
 El proyecto implementa una Arquitectura en Capas (Layered Architecture) que garantiza separación de responsabilidades, alta cohesión y bajo acoplamiento:
-
+```
 ┌──────────────────────────────────────────────────────────────┐
 │                   CLIENTE (Postman/Frontend)                │
 │                                                              │
@@ -164,7 +164,7 @@ El proyecto implementa una Arquitectura en Capas (Layered Architecture) que gara
 │  • Centralización de lógica de conversión                    │
 │  • Cálculo de campos derivados (subtotales)                  │
 └──────────────────────────────────────────────────────────────┘
-
+```
 #Ventajas de la Arquitectura en Capas
 
 - **Separación de Responsabilidades**  
