@@ -373,7 +373,7 @@ vale ahora 5.500
 **VENTAS POR SUCURSAL Y RANGO DE FECHAS**
 
 localhost:8080/api/sales/by-branch/103/date-range?startDate=2025-12-05&endDate=2025-12-19
-```
+```json
 [
     {
         "saleId": 302,
@@ -436,7 +436,7 @@ localhost:8080/api/sales/by-branch/103/date-range?startDate=2025-12-05&endDate=2
 
 **TOP 1 PRODUCTOS MAS VENDIDOS POR SUCURSAL**
 localhost:8080/api/sales/top-Selling/103?limit=1
-```
+```json
 [
     {
         "productId": 1,
@@ -463,7 +463,7 @@ localhost:8080/api/sales/top-Selling/103?limit=1
 | DELETE     | /api/branch/{id}       | Eliminar sucursal                |
 
 **LISTA DE SUCURSALES**
-```
+```json
 [
     {
         "branchId": 103,
@@ -475,10 +475,15 @@ localhost:8080/api/sales/top-Selling/103?limit=1
     }
 ]
 ```
-***MEJORAS A REALIZAR***
+## Mejoras a realizar
 
--*Este Sistema puede crecer creando clases como Empleados, Clientes, Gerentes, Provedores donde pueden heredar de una clase "persona" implementando el concepto de herencia.*
--*Implementar Spring Security para controlar que los empleados solo puedan ver datos de su sucursal o Encriptacion de Datos Sensibles como salarios, informacion    personal, metodos de pago.*
-  -*Este sistema a futuro puede necesitar de Microservicios cuando el numero de clientes crezca* 
-  -*Se debe Testear el sistema al finalizar antes de lanzarlo a produccion(Deploy)*
-  *con herramientas como JUnit, Mockito, SonarQube, MockMVC,entre otros*
+- Este sistema puede crecer creando clases como **Empleados**, **Clientes**, **Gerentes**, **Proveedores**,  
+  donde pueden heredar de una clase `"persona"` implementando el concepto de **herencia**.
+
+- Implementar **Spring Security** para controlar que los empleados solo puedan ver datos de su sucursal  
+  o aplicar **encriptación de datos sensibles** como salarios, información personal, métodos de pago.
+
+- Este sistema a futuro puede necesitar de **microservicios** cuando el número de clientes crezca.
+
+- Se debe **testear el sistema** al finalizar antes de lanzarlo a producción (**Deploy**)  
+  con herramientas como **JUnit**, **Mockito**, **SonarQube**, **MockMVC**, entre otros.
