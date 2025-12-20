@@ -323,7 +323,7 @@ vale ahora 5.500
 - Internamente en la BD se descuenta el stock del producto despues de la venta
 
 **Solicitud:**
-
+```json
 { 
   "paymentMethod": "CREDIT CARD",
   "branchId": 103,
@@ -369,11 +369,11 @@ vale ahora 5.500
     ],
     "totalAmount": 30600.0000
 }
-
+```
 **VENTAS POR SUCURSAL Y RANGO DE FECHAS**
 
 localhost:8080/api/sales/by-branch/103/date-range?startDate=2025-12-05&endDate=2025-12-19
-
+```
 [
     {
         "saleId": 302,
@@ -431,11 +431,12 @@ localhost:8080/api/sales/by-branch/103/date-range?startDate=2025-12-05&endDate=2
         ],
         "totalAmount": 30600.00
     }
-]    
+]
+```  
 
 **TOP 1 PRODUCTOS MAS VENDIDOS POR SUCURSAL**
 localhost:8080/api/sales/top-Selling/103?limit=1
-
+```
 [
     {
         "productId": 1,
@@ -448,19 +449,21 @@ localhost:8080/api/sales/top-Selling/103?limit=1
     }
 ]
 
-
+```
 
 
 
   **Sucursales**
-Método           Endpoint           Descripción
-GET              /api/branch        Obtener todas las sucursales
-POST             /api/branch        Crear nueva sucursal
-PUT              /api/branch/{id}   Actualizar sucursal
-DELETE           /api/branch/{id}   Eliminar sucursal
+
+| **Método** | **Endpoint**           | **Descripción**                  |
+|------------|------------------------|----------------------------------|
+| GET        | /api/branch            | Obtener todas las sucursales     |
+| POST       | /api/branch            | Crear nueva sucursal             |
+| PUT        | /api/branch/{id}       | Actualizar sucursal              |
+| DELETE     | /api/branch/{id}       | Eliminar sucursal                |
 
 **LISTA DE SUCURSALES**
-
+```
 [
     {
         "branchId": 103,
@@ -471,7 +474,7 @@ DELETE           /api/branch/{id}   Eliminar sucursal
         "openingHours": "Lunes a Domingo 08:00 - 21:00"
     }
 ]
-
+```
 ***MEJORAS A REALIZAR***
 
 -*Este Sistema puede crecer creando clases como Empleados, Clientes, Gerentes, Provedores donde pueden heredar de una clase "persona" implementando el concepto de herencia.*
