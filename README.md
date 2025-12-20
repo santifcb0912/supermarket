@@ -197,17 +197,19 @@ El proyecto implementa una Arquitectura en Capas (Layered Architecture) que gara
 | DELETE  | /api/products/{id}    | Eliminar producto            |
 
 
-   **DEMOSTRACION ABML PRODUCTOS CON JSON**
+  ## DEMOSTRACIÓN ABML PRODUCTOS CON JSON
 
-   **Alta**
-Solicitud: 
+### 🟢 Alta (Solicitud)
+
+```json
 {
-  "productName": "SixPack Cerveza Poker ",
+  "productName": "SixPack Cerveza Poker",
   "expirationDate": "2026-04-23",
-  "price": 18.000,
+  "price": 18000.00,
   "stockQuantity": 500,
   "category": "Licores"
 }
+
 
 Respuesta:
 {
@@ -297,7 +299,7 @@ vale ahora 5.500
     "stockQuantity": 66,
     "category": "Lácteos"
 }
-
+```
 ==============================================================
     **Ventas**
 
